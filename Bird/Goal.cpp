@@ -2,7 +2,7 @@
 
 Goal::Goal()
 {
-	graph = LoadGraph("goal.png");
+	graph = LoadGraph("Resource/goal.png");
 	x = 650;
 	y = 380;
 }

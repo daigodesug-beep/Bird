@@ -2,7 +2,7 @@
 
 Player::Player()
 {
-	graph = LoadGraph("Player1.png");
+	graph = LoadGraph("Resource/Player1.png");
 	x = 100;
 	y = 300;
 	velocityY = 0.0f;

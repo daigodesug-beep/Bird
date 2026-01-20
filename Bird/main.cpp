@@ -50,12 +50,6 @@ int WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int)
 		ScreenFlip();
 	}
 
-	// ‰æ‘œ‚Ì“Ç‚İ‚İ
-	imageHandle = LoadGraph = "resources/";
-	if (imageHandle == -1) {
-		return -1; // ‰æ‘œ‚Ì“Ç‚İ‚İ‚É¸”s‚µ‚½ê‡
-	}
-
 	DxLib_End();
 	return 0;
 }

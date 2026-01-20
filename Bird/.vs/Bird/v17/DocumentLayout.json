@@ -3,20 +3,16 @@
   "WorkspaceRootPath": "D:\\GitHub\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\Bird\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BBFD1640-56D4-4CC6-89A7-119513A71DC5}|Bird.vcxproj|D:\\GitHub\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\Bird\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{BBFD1640-56D4-4CC6-89A7-119513A71DC5}|Bird.vcxproj|solutionrelative:Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBFD1640-56D4-4CC6-89A7-119513A71DC5}|Bird.vcxproj|D:\\GitHub\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\Bird\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{BBFD1640-56D4-4CC6-89A7-119513A71DC5}|Bird.vcxproj|solutionrelative:Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{BBFD1640-56D4-4CC6-89A7-119513A71DC5}|Bird.vcxproj|D:\\GitHub\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\Bird\\Enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BBFD1640-56D4-4CC6-89A7-119513A71DC5}|Bird.vcxproj|solutionrelative:Enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BBFD1640-56D4-4CC6-89A7-119513A71DC5}|Bird.vcxproj|D:\\GitHub\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\Bird\\Goal.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{BBFD1640-56D4-4CC6-89A7-119513A71DC5}|Bird.vcxproj|solutionrelative:Goal.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BBFD1640-56D4-4CC6-89A7-119513A71DC5}|Bird.vcxproj|D:\\GitHub\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\Bird\\Enemy.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{BBFD1640-56D4-4CC6-89A7-119513A71DC5}|Bird.vcxproj|solutionrelative:Enemy.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{BBFD1640-56D4-4CC6-89A7-119513A71DC5}|Bird.vcxproj|D:\\GitHub\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\Bird\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BBFD1640-56D4-4CC6-89A7-119513A71DC5}|Bird.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BBFD1640-56D4-4CC6-89A7-119513A71DC5}|Bird.vcxproj|D:\\GitHub\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\Bird\\Goal.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -27,8 +23,12 @@
       "RelativeMoniker": "D:0:0:{BBFD1640-56D4-4CC6-89A7-119513A71DC5}|Bird.vcxproj|solutionrelative:Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BBFD1640-56D4-4CC6-89A7-119513A71DC5}|Bird.vcxproj|D:\\GitHub\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\Bird\\Enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{BBFD1640-56D4-4CC6-89A7-119513A71DC5}|Bird.vcxproj|solutionrelative:Enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{BBFD1640-56D4-4CC6-89A7-119513A71DC5}|Bird.vcxproj|D:\\GitHub\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\Bird\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BBFD1640-56D4-4CC6-89A7-119513A71DC5}|Bird.vcxproj|solutionrelative:Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBFD1640-56D4-4CC6-89A7-119513A71DC5}|Bird.vcxproj|D:\\GitHub\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\Bird\\Enemy.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BBFD1640-56D4-4CC6-89A7-119513A71DC5}|Bird.vcxproj|solutionrelative:Enemy.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,7 +38,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 243,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -46,32 +46,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "Goal.h",
               "DocumentMoniker": "D:\\GitHub\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\Bird\\Goal.h",
               "RelativeDocumentMoniker": "Goal.h",
               "ToolTip": "D:\\GitHub\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\Bird\\Goal.h",
               "RelativeToolTip": "Goal.h",
-              "ViewState": "AQIAAAAAAAAAAAAAAADwvw0AAAAMAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAMAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-01-16T00:46:50.915Z"
+              "WhenOpened": "2026-01-16T00:46:50.915Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Goal.cpp",
               "DocumentMoniker": "D:\\GitHub\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\Bird\\Goal.cpp",
               "RelativeDocumentMoniker": "Goal.cpp",
               "ToolTip": "D:\\GitHub\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\Bird\\Goal.cpp",
               "RelativeToolTip": "Goal.cpp",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAQAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAdAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-01-16T00:46:39.624Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "Enemy.h",
               "DocumentMoniker": "D:\\GitHub\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\Bird\\Enemy.h",
               "RelativeDocumentMoniker": "Enemy.h",
@@ -79,23 +80,25 @@
               "RelativeToolTip": "Enemy.h",
               "ViewState": "AQIAAAAAAAAAAAAAAADwvw4AAAAMAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-01-16T00:46:27.47Z"
+              "WhenOpened": "2026-01-16T00:46:27.47Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 0,
               "Title": "Enemy.cpp",
               "DocumentMoniker": "D:\\GitHub\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\Bird\\Enemy.cpp",
               "RelativeDocumentMoniker": "Enemy.cpp",
               "ToolTip": "D:\\GitHub\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\Bird\\Enemy.cpp",
               "RelativeToolTip": "Enemy.cpp",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAARAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAGAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-01-16T00:46:16.637Z"
+              "WhenOpened": "2026-01-16T00:46:16.637Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
               "Title": "Player.h",
               "DocumentMoniker": "D:\\GitHub\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\Bird\\Player.h",
               "RelativeDocumentMoniker": "Player.h",
@@ -103,30 +106,31 @@
               "RelativeToolTip": "Player.h",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAACAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-01-16T00:46:02.554Z"
+              "WhenOpened": "2026-01-16T00:46:02.554Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "Player.cpp",
               "DocumentMoniker": "D:\\GitHub\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\Bird\\Player.cpp",
               "RelativeDocumentMoniker": "Player.cpp",
               "ToolTip": "D:\\GitHub\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\Bird\\Player.cpp",
               "RelativeToolTip": "Player.cpp",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAAAAAA",
+              "ViewState": "AQIAABgAAAAAAAAAAAAAAAQAAAAdAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-01-16T00:45:40.551Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "main.cpp",
               "DocumentMoniker": "D:\\GitHub\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\Bird\\main.cpp",
               "RelativeDocumentMoniker": "main.cpp",
               "ToolTip": "D:\\GitHub\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\Bird\\main.cpp",
               "RelativeToolTip": "main.cpp",
-              "ViewState": "AQIAACcAAAAAAAAAAAAAAC8AAAAbAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAARAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-01-16T00:45:29.11Z",
               "EditorCaption": ""

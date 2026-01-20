@@ -2,7 +2,7 @@
 
 Enemy::Enemy()
 {
-	graph = LoadGraph("Player2.png");
+	graph = LoadGraph("Resource/Player2.png");
 	x = 800;
 	y = 420;
 }
